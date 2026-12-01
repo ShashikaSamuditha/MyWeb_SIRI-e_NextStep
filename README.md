@@ -1,2 +1,2 @@
-# MyWeb_SIRI-e_NextStep
+# SIRI-e NextStep
 My first educational web site
